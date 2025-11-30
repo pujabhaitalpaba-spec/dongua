@@ -1,0 +1,5 @@
+{
+  "name": " Donghua Streaming",
+  "description": "A modern, mobile-first streaming app for Chinese anime (donghua), supporting Full HD playback with English subtitles, daily updates, a weekly schedule, episode tracking, and downloads for offline viewing.",
+  "requestFramePermissions": []
+}
